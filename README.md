@@ -19,7 +19,7 @@
 const developer = {
     name: "Gaëtan Bougoula",
     role: "Full-Stack Developer",
-    experience: "6+ years",
+    experience: "7+ years",
     education: "Master 1 - Full-Stack Development",
     current: {
         position: "Full-Stack Developer @ Humet",
